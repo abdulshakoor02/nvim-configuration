@@ -15,6 +15,7 @@ M.general = {
     ["<C-j"] ={"<cmd> TmuxNavigationDown<CR>","window down"},
     ["<C-k"] ={"<cmd> TmuxNavigationUp<CR>","window up"},
     ["<C-l"] = {"<cmd> TmuxNavigationRight<CR>","window right"},
+    ["<leader>\""] = {"bi\"<Esc>ea\"<Esc>"},
   }
 }
 M.abc = {
